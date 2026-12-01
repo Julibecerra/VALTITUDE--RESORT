@@ -124,6 +124,15 @@ header {
     color: #D8B780;
 }
 
+/* CORRECCION ENTREGA 3: */
+
+.nav-menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
 /* MAIN */
 
 .portada {
@@ -179,6 +188,21 @@ header {
     color: #091610;
 }
 
+@media (max-width:1024px) {
+    .portada-content{
+        width: 65%;
+    }
+    .portada-content h1{
+        font-size: 2rem;
+    }
+     .portada-content h4{
+        font-size: 1rem;
+    }
+    .portada-imagen{
+        height: 350px;
+    }
+}
+
 /*ACTIVIDADES DESTACADAS*/
 
 .actividades-index {
@@ -201,16 +225,33 @@ header {
 }
 
 .actividades-tarjetas {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
+    display: grid;
+    grid-template-columns: repeat(3, 3fr);
     gap: 20px;
+    grid-template-areas: "tennis-index golf-index padel-index";
+}
+.tennis-index{
+    grid-area: tennis-index;
+}
+.golf-index{
+    grid-area: golf-index;
+}
+.padel-index{
+    grid-area: padel-index;
+}
+
+@media (max-width:1024px) {
+    .actividades-tarjetas{
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "tennis-index"
+        "golf-index"
+        "padel-index";
+    }
 }
 
 .actividad {
-    width: 33%;
-    padding: 5px;
+    padding: 20px;
     background-color: #111E18;
     border-radius: 5px;
 }
@@ -253,16 +294,34 @@ header {
 }
 
 .index-habitaciones-tarjetas {
-    display:flex;
-    flex-direction:row;
-    justify-content:center;
-    align-items:center;
+    display: grid;
+    grid-template-columns: repeat(3, 3fr);
+    grid-template-rows: repeat(2, 2fr);
     gap:20px;
+    grid-template-areas: 
+    "simple doble cuadruple"
+    "suite suite suite" ;
 }
 
+@media (max-width:1024px) {
+    .index-habitaciones-tarjetas{
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "simple"
+        "doble"
+        "cuadruple"
+        "suite";
+    }
+}
+
+.simple{grid-area: simple;}
+.doble{grid-area: doble;}
+.cuadruple{grid-area: cuadruple;}
+.suite{grid-area: suite;}
+
+
 .index-habitacion {
-    width: 33%;
-    padding: 5px;
+    padding: 20px;
     border-radius: 5px;
     border: 3px solid #9FB4A7;
 }
@@ -280,7 +339,7 @@ header {
     justify-content:flex-start;
     align-items:center;
     gap:20px;
-    padding: 15px; 
+    padding: 20px; 
 }
 
 .index-habitacion-icon{
@@ -478,4 +537,71 @@ footer{
     width: 30%;
     padding: 20px;
     text-align: center;
+}
+
+/* ACTIVIDADES PAGE */
+
+.actividades-introduccion{
+    margin: 20px;
+    text-align: center;
+}
+
+.grilla-deportes{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    grid-template-areas:
+   "tennis gimnasio"
+    "golf padel"
+    "trekking natacion";
+    margin: 40px;
+}
+
+.deporte-img{
+    width: 50px;        
+    height: auto
+    ;
+}
+
+.tennis{
+    grid-area: tennis;
+}
+.golf{
+    grid-area: golf;
+}
+.natacion{
+    grid-area: natacion;
+}
+.trekking{
+    grid-area: trekking;
+}
+.padel{
+    grid-area: padel;
+}
+.gimnasio{
+    grid-area: gimnasio;
+}
+
+.deporte{
+    background-color: #111E18;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    justify-content: center;
+    gap: 10px;
+    border-radius: 15px;
+}
+
+@media (max-width: 1024px) {
+    .grilla-deportes{
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "tenis"
+        "gimnasio"
+        "golf"
+        "padel"
+        "natacion"
+        "trekking";
+    }
 }
