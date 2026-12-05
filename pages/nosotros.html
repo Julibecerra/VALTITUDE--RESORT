@@ -5,68 +5,73 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nosotros</title>
-    <link rel="stylesheet" href="../style/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+        <link rel="stylesheet" href="../style/style.css">
+
 </head>
+
 <body>
 
     <header>
-         <nav class="nav-valtitude">
-            <div>
-                <a href="../index.html">
-                    <figure>
-                        <img src="../assets/logos/logo png.png" alt="VALTITUDE" class="logo-nav">
-                    </figure>
-                </a>
-            </div>
-
-            <div class="nav-menu">
-                <ul>
-                    <li>
-                        <a class="nav-link" href="../index.html">Inicio</a>
-                    </li>
-                    <li>
-                        <a class="nav-link" href="../pages/actividades.html">Actividades</a>
-                    </li>
-                    <li>
-                        <a class="nav-link" href="../pages/resort.html">El Resort</a>
-                    </li>
-                    <li>
-                        <a class="nav-link" href="#">Nosotros</a>
-                    </li>
-                    <li>
-                        <a class="nav-link" href="../pages/contacto.html">Contacto</a>
-                    </li>
-                </ul>
-                <div><a href="../pages/contacto.html" class="nav-button">SER MIEMBRO</a></div>
+        <!-- se agrega navbar desde bootstrap y se adapta, manteniendo algunas clases ya configuradas en entregas previas-->
+        <nav class="navbar navbar-expand-lg" data-bs-theme="dark" >
+            <div class="container-fluid">
+                <a class="navbar-brand" href="../index.html"><img src="../assets/logos/logo png.png" alt="LOGO VALTITUDE"
+                        class="logo-nav"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav" >
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="../index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="resort.html"> El Resort</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="actividades.html">Actividades</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">Contacto</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Nosotros</a>
+                        </li>
+                    </ul>
+                    <a href="contacto.html" class="nav-button ms-lg-4 mt-3 mt-lg-0" >SER MIEMBRO</a>
+                </div>
             </div>
         </nav>
 
     </header>
     <main>
-         <section class="nosotros-texto">
-        <h1>CONOCÉ VALTITUDE</h1>
-        <p>
-            VALTITUDE nace de la idea de crear un lugar donde el deporte,
-            el lujo y el bienestar convivan en armonía, rodeados de la
-            naturaleza y la tranquilidad de las montañas.
-        </p>
-    </section>
+        <section class="nosotros-texto">
+            <h1>CONOCÉ VALTITUDE</h1>
+            <p>
+                VALTITUDE nace de la idea de crear un lugar donde el deporte,
+                el lujo y el bienestar convivan en armonía, rodeados de la
+                naturaleza y la tranquilidad de las montañas.
+            </p>
+        </section>
 
-    <section class="nosotros-texto">
-        <h2>NUESTRA HISTORIA</h2>
-        <p>
-            El resort fue creado con el propósito de unir dos mundos:
-            el entrenamiento de alto rendimiento y el descanso
-            en un entorno exclusivo. Pensamos en un espacio donde
-            atletas puedan superar sus límites, perfeccionar sus
-            habilidades y disfrutar de instalaciones de primer nivel,
-            pero también donde familias puedan desconectarse de la
-            rutina, compartir momentos únicos y vivir unas vacaciones
-            inolvidables. Así nació VALTITUDE, un lugar donde cada
-            experiencia encuentra su equilibrio entre movimiento,
-            naturaleza y bienestar.
-        </p>
-    </section>
+        <section class="nosotros-texto">
+            <h2>NUESTRA HISTORIA</h2>
+            <p>
+                El resort fue creado con el propósito de unir dos mundos:
+                el entrenamiento de alto rendimiento y el descanso
+                en un entorno exclusivo. Pensamos en un espacio donde
+                atletas puedan superar sus límites, perfeccionar sus
+                habilidades y disfrutar de instalaciones de primer nivel,
+                pero también donde familias puedan desconectarse de la
+                rutina, compartir momentos únicos y vivir unas vacaciones
+                inolvidables. Así nació VALTITUDE, un lugar donde cada
+                experiencia encuentra su equilibrio entre movimiento,
+                naturaleza y bienestar.
+            </p>
+        </section>
 
     </main>
 
@@ -79,7 +84,9 @@
             ofrecer experiencias
             únicas.</p>
     </footer>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
 </body>
 
 </html>

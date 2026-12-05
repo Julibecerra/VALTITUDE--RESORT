@@ -5,41 +5,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VALTITUDE | Sports & Wellness Resort</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="./style/style.css">
+
 </head>
 
 <body>
 
     <header>
-
-        <nav class="nav-valtitude">
-            <div>
-                <a href="./index.html">
-                    <figure>
-                        <img src="assets/logos/logo png.png" alt="VALTITUDE" class="logo-nav">
-                    </figure>
-                </a>
-            </div>
-
-            <div class="nav-menu">
-                <ul>
-                    <li>
-                        <a class="nav-link" href="#">Inicio</a>
-                    </li>
-                    <li>
-                        <a class="nav-link" href="./pages/actividades.html">Actividades</a>
-                    </li>
-                    <li>
-                        <a class="nav-link" href="./pages/resort.html">El Resort</a>
-                    </li>
-                    <li>
-                        <a class="nav-link" href="./pages/nosotros.html">Nosotros</a>
-                    </li>
-                    <li>
-                        <a class="nav-link" href="./pages/contacto.html">Contacto</a>
-                    </li>
-                </ul>
-                <div><a href="./pages/contacto.html" class="nav-button">SER MIEMBRO</a></div>
+        <!-- se agrega navbar desde bootstrap y se adapta, manteniendo algunas clases ya configuradas en entregas previas-->
+        <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"><img src="./assets/logos/logo png.png" alt="LOGO VALTITUDE"
+                        class="logo-nav"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="./index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/resort.html"> El Resort</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/actividades.html">Actividades</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/contacto.html">Contacto</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/nosotros.html">Nosotros</a>
+                        </li>
+                    </ul>
+                    <a href="./pages/contacto.html" class="nav-button ms-lg-4 mt-3 mt-lg-0">SER MIEMBRO</a>
+                    <!-- Aca quise acomodar un poco la ubicacion del boton al estar en pantalla grande y en menu hamburgeusa. 
+                    Es la forma correcta de hacerlo?-->
+                </div>
             </div>
         </nav>
 
@@ -78,7 +83,9 @@
                 <p>Descubrí experiencias deportivas en un entorno unico</p>
             </div>
 
-            <div class="actividades-tarjetas">
+            <!-- Mi idea es que el carousel se muestre solo en pantallas pequenas, y en grandes se muestren las tarjetas-->
+            <!-- TARJETAS ACTIVIDADES DESTACADAS ESCRITORIO-->
+            <div class="actividades-tarjetas d-none d-lg-flex">
                 <article class="actividad tennis-index">
                     <figure>
                         <img src="./assets/img/Raqueta y pelota al atardecer.png" alt="Raqueta de tenis">
@@ -126,10 +133,74 @@
                 </article>
             </div>
 
+            <!--CAROUSEL ACTIVIDADES DESTACADAS PARA MOVIL Y TABLET-->
 
+            <div id="carousel-actividades" class="carousel slide d-lg-none">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <article class="actividad tennis-index">
+                            <figure>
+                                <img src="./assets/img/Raqueta y pelota al atardecer.png" alt="Raqueta de tenis">
+                            </figure>
+                            <div class="actividad-info">
+                                <figure>
+                                    <img src="./assets/iconos/tenis.svg" alt="icono tenis">
+                                </figure>
+                                <div class="actividad-texto">
+                                    <h3>TENNIS</h3>
+                                    <p>Canchas outdoor e indoor profesionales</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="carousel-item">
+                        <article class="actividad padel-index">
+                            <figure>
+                                <img src="./assets/img/Raquetas de pádel al atardecer.png" alt="Raqueta de padel">
+                            </figure>
+                            <div class="actividad-info">
+                                <figure>
+                                    <img src="./assets/iconos/padel.svg" alt="icono padel">
+                                </figure>
+                                <div class="actividad-texto">
+                                    <h3>PADEL</h3>
+                                    <p>Pistas panorámicas de cristal templado y césped texturizado </p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="carousel-item">
+                        <article class="actividad golf-index">
+                            <figure>
+                                <img src="./assets/img/Hierro de golf al atardecer.png" alt="Palo de golf">
+                            </figure>
+                            <div class="actividad-info">
+                                <figure>
+                                    <img src="./assets/iconos/golf.svg" alt="icono golf">
+                                </figure>
+                                <div class="actividad-texto">
+                                    <h3>GOLF</h3>
+                                    <p>Campo de golf rodeado de un entorno natural único.</p>
+                                </div>
+
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel-actividades"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel-actividades"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
         </section>
 
-        <!-- HABITACIONES DESTACADAS -->
+        <!-- TARJETAS HABITACIONES DESTACADAS PARA ESCRITORIO -->
 
         <section class="index-habitaciones">
             <div class="index-habitaciones-titulo">
@@ -137,7 +208,7 @@
                 <p>Descansa en un entorno extraordinario</p>
             </div>
 
-            <div class="index-habitaciones-tarjetas">
+            <div class="index-habitaciones-tarjetas d-none d-lg-grid">
 
                 <article class="index-habitacion simple">
                     <figure>
@@ -202,13 +273,94 @@
                         </div>
                     </div>
                 </article>
-
-
             </div>
 
+
+            <!-- CAROUSEL HABITACIONES DESTACADAS PARA MOVIL Y TABLET -->
+
+            <div id="carousel-habitaciones" class="carousel slide d-lg-none">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <article class="index-habitacion simple">
+                            <figure>
+                                <img src="./assets/img/Tipos de Habitaciones/Habitacion individual.png"
+                                    class="index-habitacion-imagen">
+                            </figure>
+                            <div class="info-habitacion">
+                                <figure>
+                                    <img src="./assets/iconos/cama_individual.png" class="index-habitacion-icon">
+                                </figure>
+                                <div class="habitacion-texto">
+                                    <h3>SIMPLE</h3>
+                                    <p>Tu espacio de serenidad entre montañas</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="carousel-item">
+                        <article class="index-habitacion doble">
+                            <figure>
+                                <img src="./assets/img/Tipos de Habitaciones/Habitacion doble.png"
+                                    class="index-habitacion-imagen">
+                            </figure>
+                            <div class="info-habitacion">
+                                <figure>
+                                    <img src="./assets/iconos/cama_doble.png" class="index-habitacion-icon">
+                                </figure>
+                                <div class="habitacion-texto">
+                                    <h3>DOBLE</h3>
+                                    <p>Una experiencia de descanso para compartir.</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="carousel-item">
+                        <article class="index-habitacion cuadruple">
+                            <figure>
+                                <img src="./assets/img/Tipos de Habitaciones/Habitacion cuadruple.png"
+                                    class="index-habitacion-imagen">
+                            </figure>
+                            <div class="info-habitacion">
+                                <figure>
+                                    <img src="./assets/iconos/cama_cuadruple.png" class="index-habitacion-icon">
+                                </figure>
+                                <div class="habitacion-texto">
+                                    <h3>CUADRUPLE</h3>
+                                    <p>Bienestar y confort para toda tu familia.</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="carousel-item">
+                        <article class="index-habitacion suite">
+                            <figure>
+                                <img src="./assets/img/Tipos de Habitaciones/Suite de lujo con vistas a la montaña.png"
+                                    class="index-habitacion-imagen">
+                            </figure>
+                            <div class="info-habitacion">
+                                <figure>
+                                    <img src="./assets/iconos/cama_cuadruple.png" class="index-habitacion-icon">
+                                </figure>
+                                <div class="habitacion-texto">
+                                    <h3>SUITE</h3>
+                                    <p>Habitacion de lujo</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel-habitaciones"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel-habitaciones"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
         </section>
-
-
 
     </main>
 
@@ -221,7 +373,9 @@
             ofrecer experiencias
             únicas.</p>
     </footer>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
 </body>
 
 
