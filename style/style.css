@@ -82,16 +82,26 @@ header {
 /* estilos actualizados a la navbar de bootstrap */
 
 .navbar{
-    background-color: #07140;
+    background-color: #07140e;
 }
 .nav-link{
     color: #F5F7F5;
+    transition: color 0.3s ease;
 }
 .navbar-nav .nav-link.active {
     color: #E2C799;
 }
 .nav-link:focus {
     color: #D8B780;
+}
+.nav-link:active {
+    background-color: transparent;
+    color: #091610;
+    border: 2px solid #D8B780;
+    border-radius: 20px;
+}
+.nav-button:active{
+    color: #07140e;
 }
 .nav-button:focus {
     background-color: #E2C799;
@@ -109,7 +119,7 @@ header {
     border: 3px solid #E2C799;
     border-radius: 30px;
     font-weight: 600;
-
+     transition: all 0.3s ease;
 }
 
 .nav-button:hover {
@@ -174,6 +184,7 @@ header {
     border-radius: 20px;
     font-weight: 600;
     letter-spacing: 2px;
+    transition: all 0.3s ease;
 
 }
 
@@ -181,6 +192,17 @@ header {
     background-color: #E2C799;
     color: #091610;
 }
+.portada-boton:active {
+    background-color: #D8B780;
+    color: #091610;
+}
+.portada-boton:focus {
+    background-color: #E2C799;
+    color: #091610;
+    outline: 2px solid #D8B780;
+}
+
+
 
 @media (max-width:1024px) {
     .portada-content{
@@ -379,7 +401,7 @@ footer{
 
 .resort-portada-content {
     width: 80%;
-    margin: 40px auto;
+    margin:  auto;
     text-align: center;
 }
 
@@ -409,6 +431,7 @@ footer{
 .habitaciones {
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
     gap: 20px;
@@ -419,7 +442,15 @@ footer{
     padding: 20px;
     background-color: #111E18;
     border-radius: 5px;
-    
+}
+
+.habitacion-suite {
+    width: 93%;
+}
+
+.suite-img{
+    height: 270px;
+    object-fit: cover;
 }
 
 .habitaciones-imgs {
@@ -430,6 +461,7 @@ footer{
 
 .habitaciones-texto{
     text-align: center;
+    padding-top: 20px;
 }
 
 /* ESPACIOS DEL RESORT */
@@ -462,6 +494,7 @@ footer{
 .espacio-img{
     width: 100%;
     height: 220px;
+    object-fit: cover;
 }
 
 .espacio-texto{
@@ -498,6 +531,7 @@ footer{
 .wellnes-espacio-img{
     width: 100%;
     height: 220px;
+    object-fit: cover;
 }
 
 .wellnes-espacio-texto{ 
@@ -506,14 +540,92 @@ footer{
 
 /* NOSOTROS PAGE */ 
 
+.nosotros-presentacion h2 {
+    margin-top: 0;
+}
+.nosotros-portada figure {
+    margin: 0;
+}
+.nosotros-portada-imagen{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    padding-bottom: 0px;
+    margin-bottom: 0;
+    display: block;
+}
+.nosotros-portada-titulo{
+    text-align: center;
+    font-size: 2.5rem;}
+
+.nosotros-contenido{
+    background-color: #F2EBDD;
+    padding-top: 30px;
+}
+.nosotros-contenido p{
+    color: #303A34;
+}
+.nosotros-contenido h2{
+    color: #091610;
+}
 .nosotros-texto{
     text-align: center;
 }
-
-.nosotros-texto h2 {
-    margin-top: 40px;
+.nosotros-presentacion{
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
 }
 
+
+
+.nuestra-historia {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+    
+}
+.nuestra-historia-img{
+    width: 100%;
+}
+
+.nuestra-historia div{
+    width: 40%;
+}
+.nosotros-filosofia {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.nosotros-filosofia h2 {
+    margin-bottom: 35px;
+}
+.filosofia-tarjetas {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.filosofia-tarjeta {
+    width: 30%;
+    padding: 25px;
+    background-color: #111E18;
+    border: 2px solid #B9955B;
+    border-radius: 5px;
+}
+
+.filosofia-tarjeta h3 {
+    color: #E2C799;
+    margin-bottom: 15px;
+}
+
+.filosofia-tarjeta p {
+    color: #F5F7F5;
+}
 /* CONTACTO PAGE */ 
 
 .contacto-texto {
@@ -590,6 +702,57 @@ footer{
     border-radius: 15px;
 }
 
+/* MEDIA QUERIES */
+/* se adapta la pagina RESORT */
+
+@media (max-width: 767px) {
+    .habitaciones{
+        display: flex;
+        flex-direction: column; 
+      }
+    .habitacion {
+        width:90%; 
+    }
+    .espacios{
+        display: flex;
+        flex-direction: column;
+    }
+    .espacio{
+        width: 90%;
+    }
+    .wellnes-tarjetas{
+        display: flex;
+        flex-direction: column;
+    }
+    .wellnes-espacio{
+        width: 90%;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+     .habitaciones{
+        display: flex;
+        flex-direction: column; 
+      }
+    .habitacion {
+        width:90%; 
+    }
+    .espacios{
+        display: flex;
+        flex-direction: column;
+    }
+    .espacio{
+        width: 90%;
+    }
+    .wellnes-tarjetas{
+        display: flex;
+        flex-direction: column;
+    }
+    .wellnes-espacio{
+        width: 90%;
+    }
+}
+
 @media (max-width: 1024px) {
     .grilla-deportes{
         grid-template-columns: 1fr;
@@ -600,5 +763,27 @@ footer{
         "padel"
         "natacion"
         "trekking";
+    }
+    .filosofia-tarjetas {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .filosofia-tarjeta {
+        width: 90%;
+    }
+    .nuestra-historia {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .nuestra-historia div{
+        width: 75%;
+    }
+    .contacto-info {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
 }

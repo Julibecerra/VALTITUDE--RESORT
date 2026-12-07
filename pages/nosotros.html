@@ -7,7 +7,7 @@
     <title>Nosotros</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-        <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/style.css">
 
 </head>
 
@@ -15,15 +15,15 @@
 
     <header>
         <!-- se agrega navbar desde bootstrap y se adapta, manteniendo algunas clases ya configuradas en entregas previas-->
-        <nav class="navbar navbar-expand-lg" data-bs-theme="dark" >
+        <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
             <div class="container-fluid">
-                <a class="navbar-brand" href="../index.html"><img src="../assets/logos/logo png.png" alt="LOGO VALTITUDE"
-                        class="logo-nav"></a>
+                <a class="navbar-brand" href="../index.html"><img src="../assets/logos/logo png.png"
+                        alt="LOGO VALTITUDE" class="logo-nav"></a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                     aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
-                <div class="collapse navbar-collapse justify-content-end" id="navbarNav" >
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
                     <ul class="navbar-nav">
                         <li class="nav-item">
                             <a class="nav-link" aria-current="page" href="../index.html">Inicio</a>
@@ -41,36 +41,84 @@
                             <a class="nav-link active" href="#">Nosotros</a>
                         </li>
                     </ul>
-                    <a href="contacto.html" class="nav-button ms-lg-4 mt-3 mt-lg-0" >SER MIEMBRO</a>
+                    <a href="contacto.html" class="nav-button ms-lg-4 mt-3 mt-lg-0">SER MIEMBRO</a>
                 </div>
             </div>
         </nav>
 
     </header>
     <main>
-        <section class="nosotros-texto">
-            <h1>CONOCÉ VALTITUDE</h1>
-            <p>
-                VALTITUDE nace de la idea de crear un lugar donde el deporte,
-                el lujo y el bienestar convivan en armonía, rodeados de la
-                naturaleza y la tranquilidad de las montañas.
-            </p>
+        <section class="nosotros-portada"> <!-- se avanza con el contenido html de esta pagina-->
+            <figure>
+                <img src="../assets/img/Nosotros/nosotros-portada.png" alt="Nuestro Hotel"
+                    class="nosotros-portada-imagen">
+            </figure>
         </section>
 
-        <section class="nosotros-texto">
-            <h2>NUESTRA HISTORIA</h2>
-            <p>
-                El resort fue creado con el propósito de unir dos mundos:
-                el entrenamiento de alto rendimiento y el descanso
-                en un entorno exclusivo. Pensamos en un espacio donde
-                atletas puedan superar sus límites, perfeccionar sus
-                habilidades y disfrutar de instalaciones de primer nivel,
-                pero también donde familias puedan desconectarse de la
-                rutina, compartir momentos únicos y vivir unas vacaciones
-                inolvidables. Así nació VALTITUDE, un lugar donde cada
-                experiencia encuentra su equilibrio entre movimiento,
-                naturaleza y bienestar.
-            </p>
+        <section class="nosotros-contenido">
+            <div class="nosotros-texto nosotros-presentacion">
+                <h2>CONOCÉ VALTITUDE</h2>
+                <p>
+                    VALTITUDE nace de la idea de crear un lugar donde el deporte,
+                    el lujo y el bienestar convivan en armonía, rodeados de la
+                    naturaleza y la tranquilidad de las montañas.
+                </p>
+            </div>
+
+            <div class="nosotros-texto nuestra-historia">
+                <div>
+                    <figure>
+                        <img src="../assets/img/Nosotros/nosotros-nuestra historia.png" alt="Nuestra Historia"
+                            class="nuestra-historia-img">
+                    </figure>
+                </div>
+                <div>
+                    <h2>NUESTRA HISTORIA</h2>
+                    <p>
+                        El resort fue creado con el propósito de unir dos mundos:
+                        el entrenamiento de alto rendimiento y el descanso
+                        en un entorno exclusivo. Pensamos en un espacio donde
+                        atletas puedan superar sus límites, perfeccionar sus
+                        habilidades y disfrutar de instalaciones de primer nivel,
+                        pero también donde familias puedan desconectarse de la
+                        rutina, compartir momentos únicos y vivir unas vacaciones
+                        inolvidables. Así nació VALTITUDE, un lugar donde cada
+                        experiencia encuentra su equilibrio entre movimiento,
+                        naturaleza y bienestar.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="nosotros-filosofia">
+                <h2>NUESTRA FILOSOFIA</h2>
+
+                <div class="filosofia-tarjetas">
+
+                    <div class="filosofia-tarjeta">
+                        <h3>NATURALEZA</h3>
+                        <p>
+                            Un entorno único donde las montañas y el paisaje
+                            forman parte de cada experiencia.
+                        </p>
+                    </div>
+                    <div class="filosofia-tarjeta">
+                        <h3>BIENESTAR</h3>
+                        <p>
+                            Un espacio pensado para encontrar el equilibrio
+                            entre actividad física, descanso y relajación.
+                        </p>
+                    </div>
+                    <div class="filosofia-tarjeta">
+                        <h3>SUPERACIÓN</h3>
+                        <p>
+                            Impulsamos a cada persona a descubrir su potencial
+                            y alcanzar nuevos desafíos.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
         </section>
 
     </main>
